@@ -1,25 +1,25 @@
 class Concord < Formula
   desc "A terminal user interface client for Discord"
   homepage "https://github.com/chojs23/concord"
-  version "2.7.3"
+  version "2.7.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/chojs23/concord/releases/download/v2.7.3/concord-aarch64-apple-darwin.tar.xz"
-      sha256 "f05249a89e02ede8ca3a30f2983f1241c0d4d977c12280ebb412d5de629c59ca"
+      url "https://github.com/chojs23/concord/releases/download/v2.7.4/concord-aarch64-apple-darwin.tar.xz"
+      sha256 "6b4a6936219d21dd7cecfef6de3fc6908ac3c9e7961d34aa217929d737fc4d3d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/chojs23/concord/releases/download/v2.7.3/concord-x86_64-apple-darwin.tar.xz"
-      sha256 "15f71c61702523ae7ed016b0dde47e55970515da4c8846b1e609b857b366f9c2"
+      url "https://github.com/chojs23/concord/releases/download/v2.7.4/concord-x86_64-apple-darwin.tar.xz"
+      sha256 "03293a1d5c1f621b4078dd7b505b37b5f5019e9760a78e73e9839782a6148698"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/chojs23/concord/releases/download/v2.7.3/concord-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "01bfcf3f95e2c3960d0fb2a29cb75e7869dd226fafb287d08e000682546b6c06"
+      url "https://github.com/chojs23/concord/releases/download/v2.7.4/concord-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ad8318990c777bd44e6b7dddd3a5613a81905998ec37ca561cb0bb345e4de3c4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/chojs23/concord/releases/download/v2.7.3/concord-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a55758c94ce815f30bd0264fdec857d36a667f090c9b5e71b32689a9898aea2d"
+      url "https://github.com/chojs23/concord/releases/download/v2.7.4/concord-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "39766c45622db96054fc0e0e60d7f8a6f4a5b7d537a08b8b194359fb8d6e918b"
     end
   end
   license "GPL-3.0-only"
