@@ -1,9 +1,9 @@
 cask "ripgrip" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.1"
-  sha256 arm:   "8d80d440189c6addc8d77deda990d1b51d901e4de84fa905f8640f4b04de950d",
-         intel: "0eb3eed9fd5a43dbf48baa5cf47fca3dc823d1be5fadacd1f7f978ce75d9f676"
+  version "0.1.2"
+  sha256 arm:   "cbd664fd1b6bfb0501c1617cf03684b9790c2ea426e340906b47834eb7a3575f",
+         intel: "2ff54a048f57e3dd74360eeb9ce14f97d626bd2b08b1e998c3556cbd18d0bd9d"
 
   url "https://github.com/chojs23/ripgrip/releases/download/v#{version}/ripgrip-macos-#{arch}.dmg"
   name "ripgrip"
